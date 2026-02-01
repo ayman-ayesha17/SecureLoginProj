@@ -1,0 +1,26 @@
+{
+  "Ayman": {
+    "password": "$2b$10$j8OaK4cDkgPREr1G/USCM.NGIzBZuu59JIoJz7Sq.t8suDrzGYDgO",
+    "failedAttempts": 0,
+    "locked": false,
+    "lastIP": "::1"
+  },
+  "Ayesha": {
+    "password": "$2b$10$PEXhTjz1lcQO1FEb0xjGveRGFx1dRZimia3go2FD7KRy0qi.S2o4u",
+    "failedAttempts": 3,
+    "locked": true,
+    "lastIP": "::1"
+  },
+  "Elli": {
+    "password": "$2b$10$SZTbk2azMyPwfmoFx2FRseEXCAAIcFa/wzUrbRfQOLyUGs9O/ohLW",
+    "failedAttempts": 0,
+    "locked": false,
+    "lastIP": "::1"
+  },
+  "Aish": {
+    "password": "$2b$10$7XdJCudScngDmbz91Uepuu6JXy7WxtWj4IZoq4T99wa9wMayupm5i",
+    "failedAttempts": 0,
+    "locked": false,
+    "lastIP": "::1"
+  }
+}
